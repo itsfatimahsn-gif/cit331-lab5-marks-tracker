@@ -61,6 +61,5 @@ JSON.stringify converts an object into text for storage. JSON.parse converts tha
 
 Sorting should use a copy of the records array. Using [...records] prevents the original data from being rearranged when the user changes the sort order.
 
-## Validation
 
 The ^ and $ anchors make sure the course code matches the entire input. Without them, a valid-looking course code could appear inside an invalid longer value.
